@@ -1,0 +1,121 @@
+
+/* Full page background and centering */
+.signup-page {
+  min-height: calc(100vh - 65px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: #eeeaf7;
+  box-sizing: border-box;
+}
+
+/* Signup card */
+.signup-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 28px;
+  background: #e6e0f2;
+  box-shadow:
+    12px 12px 25px #c9c3d4,
+    -12px -12px 25px #ffffff;
+  box-sizing: border-box;
+}
+
+/* Heading */
+.signup-container h2 {
+  text-align: center;
+  color: #493d68;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* Form layout */
+.signup-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Input groups */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Input and dropdown */
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  outline: none;
+  border-radius: 14px;
+  background: #e6e0f2;
+  color: #493d68;
+  font-size: 15px;
+  box-sizing: border-box;
+
+  box-shadow:
+    inset 5px 5px 10px #c9c3d4,
+    inset -5px -5px 10px #ffffff;
+}
+
+/* Placeholder */
+.form-group input::placeholder {
+  color: #9288a8;
+}
+
+/* Focus effect */
+.form-group input:focus,
+.form-group select:focus {
+  box-shadow:
+    inset 3px 3px 7px #c9c3d4,
+    inset -3px -3px 7px #ffffff,
+    0 0 0 2px #a997d0;
+}
+
+/* Validation messages */
+.form-group p {
+  color: #d64d70;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Signup button */
+.signup-container button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 15px;
+  background: #8872bd;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+
+  box-shadow:
+    6px 6px 12px #c9c3d4,
+    -6px -6px 12px #ffffff;
+
+  transition: 0.2s ease;
+}
+
+.signup-container button:hover {
+  background: #755eaa;
+  transform: translateY(-2px);
+}
+
+.signup-container button:active {
+  transform: translateY(1px);
+  box-shadow: inset 3px 3px 6px #604b91;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .signup-container {
+    padding: 28px 22px;
+  }
+}
